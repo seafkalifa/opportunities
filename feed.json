@@ -2,16 +2,16 @@
   "updated": "2027-01-01T17:00:00+02:00",
   "items": [
     {
-      "title": "رواد مصر الرقمية DEPI — الدورة السادسة",
-      "kind": "منحة",
+      "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
+      "kind": "كورس",
       "where": "أونلاين + مراكز إبداع في المحافظات",
-      "deadline": "مفتوح — الأماكن بأولوية التسجيل",
+      "deadline": "مفتوح - الأماكن بأولوية التسجيل",
       "url": "https://depi.gov.eg/",
       "note": "١٤ أسبوع مجانًا من وزارة الاتصالات، مسارات SOC Analyst و Penetration Tester، للطلاب والخريجين، التدريب يبدأ ٢٩ يناير. شرط: كورس Oracle MyLearn مجاني."
     },
     {
-      "title": "ITIDA Gigs — الدورة الثانية",
-      "kind": "تدريب",
+      "title": "ITIDA Gigs - الدورة الثانية",
+      "kind": "كورس",
       "where": "أونلاين + ورش في Creativa",
       "deadline": "مفتوح",
       "url": "https://sprints.ai/en-us/itida-gigs/apply",
@@ -19,7 +19,7 @@
     },
     {
       "title": "Cisco Networking Basics",
-      "kind": "تدريب",
+      "kind": "كورس",
       "where": "أونلاين",
       "deadline": "مفتوح",
       "url": "https://www.netacad.com/courses/networking-basics",
