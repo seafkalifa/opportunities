@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T17:00:00+02:00",
+  "updated": "2027-01-01T01:45:00+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -24,6 +24,43 @@
       "deadline": "مفتوح",
       "url": "https://www.netacad.com/courses/networking-basics",
       "note": "كورس شبكات مجاني من Cisco Networking Academy، متاح بالعربي، وشهادته تفيد في أي مسار شبكات."
+    }
+  ],
+  "events": [
+    {
+      "title": "AWS Agentic AI Day - Egypt",
+      "city": "القاهرة الجديدة",
+      "date": "2027-01-18",
+      "url": "https://aws-experience.com/emea/smb/e/11dae/aws-agentic-ai-day---egypt",
+      "note": "نص يوم ١٠ لـ ٣ في دوسيت ثاني ليك فيو، مجاني بس التسجيل مطلوب والأماكن محدودة."
+    },
+    {
+      "title": "Cairo Dreamin' 2027",
+      "city": "القاهرة",
+      "date": "2027-01-30",
+      "url": "https://www.cairodreamin.com/",
+      "note": "مؤتمر مجتمع Salesforce في سانت ريجيس القاهرة، بتذاكر."
+    },
+    {
+      "title": "ICA Africa 2027",
+      "city": "القاهرة الجديدة",
+      "date": "2027-02-01",
+      "url": "https://www.icaafricaevent.com/",
+      "note": "مؤتمر ومعرض أتمتة وأمن سيبراني، ١-٣ فبراير."
+    },
+    {
+      "title": "MENA Cyber Security Conference 2027 - Egypt Edition",
+      "city": "القاهرة",
+      "date": "2027-02-02",
+      "url": "https://mena-cybersecurity.com/egypt/",
+      "note": "مؤتمر أمن سيبراني، التسجيل للوفود والمشاركين."
+    },
+    {
+      "title": "caisec '27 - Cairo Security Conference",
+      "city": "العاصمة الإدارية",
+      "date": "2027-04-19",
+      "url": "https://caisec.org/",
+      "note": "مؤتمر الأمن السيبراني الكبير في مصر، ١٩-٢٠ أبريل في سانت ريجيس."
     }
   ]
 }
