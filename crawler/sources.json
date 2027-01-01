@@ -1,0 +1,45 @@
+{
+  "_note": "كل مصدر هنا اتأكدت إنه بيرجع بيانات مقروءة للآلة (مش HTML بيتغير كل شهر). اللي مش هنا محتاج إيد بشر — التفاصيل في BRIEF-5-crawler.md.",
+  "sources": [
+    {
+      "type": "meetup-ics",
+      "id": "owasp-cairo",
+      "url": "https://www.meetup.com/owasp-cairo-chapter/events/ical/",
+      "tracks": ["it", "it-cyber"],
+      "city": "القاهرة"
+    },
+    {
+      "type": "workday",
+      "id": "valeo-egypt",
+      "tenant": "valeo",
+      "site": "valeo_jobs",
+      "search": "Egypt",
+      "tracks": ["automotive", "it", "it-software", "energy"],
+      "keywords": ["intern", "graduate", "trainee", "cyber", "software", "embedded", "electronic", "power", "mechatronic", "data", "cloud", "devops", "sre"],
+      "levelByKeyword": { "intern": "للطلبة", "trainee": "للطلبة", "graduate": "حديث تخرج", "junior": "حديث تخرج" }
+    },
+    {
+      "type": "workday",
+      "id": "siemens-egypt",
+      "tenant": "siemens",
+      "site": "siemens_careers",
+      "search": "Egypt",
+      "enabled": false,
+      "why": "بيرد 401 من غير تسجيل دخول — مش قابل للزحف"
+    },
+    {
+      "type": "greenhouse",
+      "id": "example-greenhouse",
+      "board": "REPLACE_WITH_BOARD_TOKEN",
+      "enabled": false,
+      "why": "محتاج توكن الشركة؛ الشكل شغال (اتأكدت من boards-api.greenhouse.io)"
+    },
+    {
+      "type": "lever",
+      "id": "example-lever",
+      "company": "REPLACE_WITH_COMPANY",
+      "enabled": false,
+      "why": "محتاج اسم الشركة على Lever؛ الشكل شغال (اتجرب على leverdemo)"
+    }
+  ]
+}

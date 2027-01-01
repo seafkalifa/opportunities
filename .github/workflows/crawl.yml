@@ -1,0 +1,101 @@
+# الزاحف اليومي. لازم يكون في .github/workflows/ في جذر ريبو opportunities،
+# والسكربت في crawler/. مابيكتبش فرص جديدة — بيكتب مرشحين للمراجعة، وبس بيحدّث
+# «آخر تحقق» للبنود اللي شافها بنفسه في مصدرها.
+name: crawl
+
+on:
+  schedule:
+    - cron: "30 4 * * *"   # ٦:٣٠ ص القاهرة
+  workflow_dispatch:
+
+permissions:
+  contents: write   # عشان يكتب feed.json (الحقل checked بس، والسكربت بيمنع غيره)
+  issues: write     # عشان قائمة «محتاج تأكيد» تبقى issue مش ملف حد ينساه
+
+concurrency:
+  group: crawl
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: crawler
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: زحف
+        run: node crawl.mjs --feed ../feed.json --out candidates.json --seen-out seen.json | tee crawl-report.md
+
+      - name: تحديث «آخر تحقق»
+        id: stamp
+        run: |
+          set +e
+          node stamp-checked.mjs --feed ../feed.json --seen seen.json --in-place | tee stamp-report.md
+          code=${PIPESTATUS[0]}
+          set -e
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          # 0 = تمام، 1 = حماية اتكسرت (حقل غير checked اتغيّر)، 2 = فوق سقف الختم.
+          # في الحالتين 1 و2 مفيش commit.
+
+      - name: Commit لو فيه بند اتأكد
+        if: steps.stamp.outputs.code == '0'
+        working-directory: .
+        run: |
+          if git diff --quiet -- feed.json; then
+            echo "مفيش بند اتأكد النهاردة — مش بعمل commit فاضي."
+            exit 0
+          fi
+          git config user.name "foras-crawler"
+          git config user.email "actions@users.noreply.github.com"
+          git add feed.json
+          git commit -m "Feed: آخر تحقق من الزاحف $(date -u +%F)"
+          git push
+
+      - name: قائمة «محتاج تأكيد»
+        if: steps.stamp.outputs.code == '0'
+        working-directory: .
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -e
+          if [ ! -f crawler/verify-list.json ]; then exit 0; fi
+          COUNT=$(node -e "console.log(require('./crawler/verify-list.json').needsHuman)")
+          BODY=$(cat crawler/verify-list.md)
+          TITLE="🟡 محتاج تأكيد: ${COUNT} بند"
+          EXISTING=$(gh api -X GET "repos/$REPO/issues" -f state=open -f labels=verify --jq '.[0].number' || true)
+          if [ "$COUNT" = "0" ]; then
+            if [ -n "$EXISTING" ] && [ "$EXISTING" != "null" ]; then
+              gh api -X POST "repos/$REPO/issues/$EXISTING/comments" -f body="خلصت — كل البنود اتأكدت."
+              gh api -X PATCH "repos/$REPO/issues/$EXISTING" -f state=closed
+            fi
+            exit 0
+          fi
+          if [ -n "$EXISTING" ] && [ "$EXISTING" != "null" ]; then
+            gh api -X PATCH "repos/$REPO/issues/$EXISTING" -f title="$TITLE" -f body="$BODY"
+          else
+            gh api -X POST "repos/$REPO/issues" -f title="$TITLE" -f body="$BODY" -f labels[]=verify
+          fi
+
+      - name: فشل لو الحماية اشتغلت
+        if: steps.stamp.outputs.code != '0'
+        run: |
+          echo "::error::الزاحف وقف قبل ما يكتب (كود ${{ steps.stamp.outputs.code }}). شوف stamp-report.md وseen.json."
+          exit 1
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: crawl
+          path: |
+            crawler/candidates.json
+            crawler/crawl-report.md
+            crawler/stamp-report.md
+            crawler/verify-list.md
+            crawler/verify-list.json
+            crawler/seen.json
