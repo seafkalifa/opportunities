@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:18:00+02:00",
+  "updated": "2027-01-01T04:20:00+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -12,7 +12,8 @@
         "it",
         "it-cyber"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": null
     },
     {
       "title": "ITIDA Gigs - الدورة الثانية",
@@ -24,7 +25,8 @@
       "tracks": [
         "it"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": null
     },
     {
       "title": "Cisco Networking Basics",
@@ -37,7 +39,8 @@
         "it",
         "it-networks"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": null
     },
     {
       "title": "خريطة طريق مهندس الأتمتة الصناعية",
@@ -52,7 +55,8 @@
       "tracks": [
         "mechatronics"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     },
     {
       "title": "Embedded C: أساسيات الهاردوير وكتابة Device Drivers",
@@ -67,7 +71,8 @@
       "tracks": [
         "mechatronics"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     },
     {
       "title": "ميكاترونكس وتحكم آلي بشهادات سيمنس (SMSCP / SITRAIN)",
@@ -83,7 +88,8 @@
         "mechatronics",
         "automotive"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     },
     {
       "title": "التدريب الصيفي في المعهد القومي للاتصالات (مسار الإلكترونيات)",
@@ -98,7 +104,8 @@
       "tracks": [
         "mechatronics"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     },
     {
       "title": "برنامج تطوير طلاب الجامعات والتدريب الصيفي في السويدي إلكتريك",
@@ -114,7 +121,8 @@
         "mechatronics",
         "energy"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     },
     {
       "title": "تدريب هندسة سيارات في ورش بورش وهارلي ديفيدسون وسكانيا",
@@ -129,7 +137,8 @@
       "tracks": [
         "automotive"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": "2027-02-19"
     },
     {
       "title": "دبلومة السيارات الشاملة — ميكانيكا وكهرباء وتشخيص أعطال",
@@ -144,7 +153,8 @@
       "tracks": [
         "automotive"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     },
     {
       "title": "الشاملة في الطاقة الشمسية (أونلاين) + كورسات قصيرة",
@@ -159,7 +169,8 @@
       "tracks": [
         "energy"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     },
     {
       "title": "البرامج التدريبية في هيئة الطاقة الجديدة والمتجددة (NREA)",
@@ -174,7 +185,8 @@
       "tracks": [
         "energy"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     },
     {
       "title": "التدريب الصيفي «مصادر الطاقات المتجددة» لطلاب الهندسة",
@@ -189,7 +201,8 @@
       "tracks": [
         "energy"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": null
     }
   ],
   "events": [
@@ -208,7 +221,8 @@
         "it-cyber",
         "it-software"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": "2027-01-16"
     },
     {
       "title": "AWS Agentic AI Day - Egypt",
@@ -224,7 +238,8 @@
         "it",
         "it-cloud"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": "2027-01-18"
     },
     {
       "title": "Cairo Dreamin' 2027",
@@ -242,7 +257,8 @@
         "it-software",
         "it-erp"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": "2027-01-30"
     },
     {
       "title": "ICA Africa 2027",
@@ -261,7 +277,8 @@
         "it-cyber",
         "it-iot"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": "2027-02-01"
     },
     {
       "title": "MENA Cyber Security Conference 2027 - Egypt Edition",
@@ -277,7 +294,8 @@
         "it",
         "it-cyber"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": "2027-02-02"
     },
     {
       "title": "Apache Iceberg - Middle East & Africa Community Meetup",
@@ -293,7 +311,8 @@
         "it",
         "it-data"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": "2027-02-04"
     },
     {
       "title": "NUCPA 2027 - Nile University Coding Arena",
@@ -309,7 +328,8 @@
         "it",
         "it-software"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": "2027-02-06"
     },
     {
       "title": "Egypt Energy Show 2027 (EGYPES)",
@@ -324,7 +344,8 @@
       "tracks": [
         "energy"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": "2027-03-30"
     },
     {
       "title": "EVCharge Live Egypt 2027 — معرض شحن السيارات الكهربائية",
@@ -340,7 +361,8 @@
         "automotive",
         "energy"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": "2027-04-18"
     },
     {
       "title": "Solar & Storage Live Egypt 2027 — معرض الطاقة الشمسية والتخزين",
@@ -355,7 +377,8 @@
       "tracks": [
         "energy"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": "2027-04-18"
     },
     {
       "title": "ROV Egypt 2027 — مسابقة روبوتات تحت الماء",
@@ -370,7 +393,8 @@
       "tracks": [
         "mechatronics"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": "2027-04-21"
     },
     {
       "title": "AISPRINT Hackathon - GDG on Campus EUI",
@@ -386,7 +410,8 @@
         "it",
         "it-software"
       ],
-      "added": "2026-12-31"
+      "added": "2026-12-31",
+      "deadline_iso": "2027-05-07"
     },
     {
       "title": "معرض تكنولوجيا الأتمتة 2027 (+ معرض X Factory)",
@@ -401,7 +426,8 @@
       "tracks": [
         "mechatronics"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": "2027-06-01"
     },
     {
       "title": "Autotech Egypt 2027 — معرض سوق ما بعد البيع للسيارات",
@@ -416,7 +442,8 @@
       "tracks": [
         "automotive"
       ],
-      "added": "2027-01-01"
+      "added": "2027-01-01",
+      "deadline_iso": "2027-10-08"
     }
   ]
 }
