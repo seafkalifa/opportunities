@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:37:11+02:00",
+  "updated": "2027-01-01T18:40:31+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -1157,6 +1157,174 @@
       "remote": true,
       "id": "lx6ar5h",
       "checked": "2027-01-01"
+    },
+    {
+      "title": "Web Design with HTML وCSS وJavaScript — freeCodeCamp",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — freeCodeCamp",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.freecodecamp.org/learn/html-css-javascript",
+      "note": "متحقق ١ يناير ٢٠٢٧: مجاني بالكامل، والمنهج الجديد المحدّث (٣١٨ خطوة HTML لوحدها) وفيه مشاريع واختبارات تلقائية وشهادة على المسار.",
+      "summary": "منهج تصميم ويب كامل: HTML وCSS وJavaScript، مع مشاريع بتتبني بإيدك خطوة بخطوة. مجاني بالكامل، وأحسن مدخل لطالب أول سنة عايز يطلع بموقع شغال في إيده.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-software"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "in6ady1",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CS50x — مقدمة علوم الحاسب من هارفارد",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — HarvardX على edX",
+      "deadline": "الدورة شغالة لحد ٣٠ يونيو ٢٠٢٧ — والتقدم فيها self-paced",
+      "url": "https://www.edx.org/learn/computer-science/harvard-university-cs50-s-introduction-to-computer-science",
+      "note": "متحقق ١ يناير ٢٠٢٧: مفتوحة (بدأت ٢٥ ديسمبر وتنتهي ٣٠ يونيو ٢٠٢٧). المحتوى مجاني في وضع Audit؛ الشهادة الموثقة بفلوس.",
+      "summary": "أشهر كورس مقدمة لعلوم الحاسب: C وبايثون وSQL وHTML، بمشاريع أسبوعية ومسابقة في الآخر. مفيش شرط خبرة سابقة — تلت طلبة CS50 معملوش برمجة قبل كده.",
+      "costKind": "free",
+      "costLabel": "مجاني في وضع Audit — الشهادة الموثقة بفلوس",
+      "tracks": [
+        "it",
+        "it-software"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": "2027-06-30",
+      "remote": true,
+      "id": "1t0a9vo",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "CS50P — مقدمة البرمجة ببايثون من هارفارد",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — HarvardX على edX",
+      "deadline": "الدورة شغالة لحد ٣٠ يونيو ٢٠٢٧ — self-paced",
+      "url": "https://www.edx.org/learn/python/harvard-university-cs50-s-introduction-to-programming-with-python",
+      "note": "متحقق ١ يناير ٢٠٢٧: مفتوحة (٢٥ ديسمبر–٣٠ يونيو ٢٠٢٧)، ١٠ أسابيع، ومن غير أي خبرة سابقة. المحتوى مجاني في Audit والشهادة بفلوس.",
+      "summary": "بايثون من الصفر: الدوال، الملفات، الاختبارات، والمكتبات، بمشاريع صغيرة كل أسبوع. مناسب لو خلص أساسيات C أو عايز يبدأ بايثون بجدية.",
+      "costKind": "free",
+      "costLabel": "مجاني في وضع Audit — الشهادة بفلوس",
+      "tracks": [
+        "it",
+        "it-software"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": "2027-06-30",
+      "remote": true,
+      "id": "1xjq7hf",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Intro to Machine Learning — كاجل",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — Kaggle Learn",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+      "note": "متحقق ١ يناير ٢٠٢٧: مجاني، ٣ ساعات، وبيخلص بشهادة. التمارين كود جوه المتصفح.",
+      "summary": "أول خطوة في تعلم الآلة: إزاي الموديل بيتعلم، تدريب أول موديل، وتقييم نتايجه. قصير ومش محتاج رياضة تقيلة، وبيتبني على بايثون.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-data"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "8mqvxw3",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Elements of AI — مقدمة الذكاء الاصطناعي من جامعة هلسنكي",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — MinnaLearn وجامعة هلسنكي",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.elementsofai.com/",
+      "note": "متحقق ١ يناير ٢٠٢٧: مجاني بالكامل، والشهادة الرقمية مجانية كمان — بتظهر في البروفايل بعد ما تمارينك تتصحح.",
+      "summary": "مقدمة في الذكاء الاصطناعي لغير المتخصصين: إيه اللي AI بيعمله وإيه اللي مش بيعمله، وإزاي بيأثر على حياتنا وشغلنا. من غير رياضة ولا برمجة، وأكتر من ٢ مليون واحد خدوه.",
+      "costKind": "free",
+      "costLabel": "مجاني — والشهادة مجانية",
+      "tracks": [
+        "it",
+        "it-data"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "iitnikq",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "أساسيات البيانات في Azure — مسار مايكروسوفت",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — Microsoft Learn",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://learn.microsoft.com/en-us/training/paths/azure-data-fundamentals-explore-core-data-concepts/",
+      "note": "متحقق ١ يناير ٢٠٢٧: مسار مجاني بالكامل، وحدتين، مبتدئ. امتحان DP-900 بفلوس لو حبيت الشهادة الرسمية.",
+      "summary": "أساسيات البيانات في السحابة: قواعد البيانات العلائقية وغير العلائقية، وتحليل البيانات. مدخل كويس لقواعد البيانات ومسار الداتا كله.",
+      "costKind": "free",
+      "costLabel": "التدريب مجاني — الامتحان مدفوع",
+      "tracks": [
+        "it",
+        "it-data"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "rne6mcx",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "أساسيات DevOps — مسار مايكروسوفت (AZ-2008)",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — Microsoft Learn",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://learn.microsoft.com/en-us/training/paths/devops-foundations-core-principles-practices/",
+      "note": "متحقق ١ يناير ٢٠٢٧: مسار مجاني بالكامل، ٥ وحدات، مبتدئ، والشغل كله على GitHub.",
+      "summary": "أساسيات DevOps: التكامل والتسليم المستمر (CI/CD)، والتعاون بين التطوير والتشغيل، والأتمتة على GitHub. مدخل مسار الكلاود والـDevOps من غير أي تكلفة.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-cloud"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "0j64jvm",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "أساسيات تجربة المستخدم — Google UX على Coursera",
+      "kind": "كورس",
+      "where": "أونلاين",
+      "deadline": "",
+      "url": "https://www.coursera.org/learn/foundations-user-experience-design",
+      "note": "أول كورس في شهادة Google UX. التسجيل والمحتوى مجاني (audit)، والشهادة بفلوس أو بمنحة من Coursera.",
+      "summary": "أساسيات تصميم تجربة المستخدم من جوجل: مراحل التصميم، أبحاث المستخدم، النماذج الأولية، والاختبار. المحتوى مجاني للتعلّم، والدفع للشهادة بس.",
+      "tracks": [
+        "it",
+        "it-software"
+      ],
+      "costKind": "free",
+      "costLabel": "المحتوى مجاني — الشهادة بفلوس",
+      "remote": true,
+      "deadline_iso": null,
+      "level": null,
+      "added": "2027-01-01",
+      "checked": "2027-01-01",
+      "id": "t6c47nx"
     }
   ],
   "events": [
@@ -1430,5 +1598,5 @@
       "checked": "2027-01-01"
     }
   ],
-  "checked_at": "2027-01-01T18:35:14+02:00"
+  "checked_at": "2027-01-01T18:40:31+02:00"
 }
