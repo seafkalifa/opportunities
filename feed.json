@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:12:00+02:00",
+  "updated": "2027-01-01T04:18:00+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -11,7 +11,8 @@
       "tracks": [
         "it",
         "it-cyber"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "ITIDA Gigs - الدورة الثانية",
@@ -22,7 +23,8 @@
       "note": "ثلاثة شهور مجانًا عن العمل الحر حتى أول مشروع مدفوع بالدولار. للطلاب من ١٨ سنة، ويحتاج إنجليزي بمستوى B1 واختبار تقني.",
       "tracks": [
         "it"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "Cisco Networking Basics",
@@ -34,7 +36,8 @@
       "tracks": [
         "it",
         "it-networks"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "خريطة طريق مهندس الأتمتة الصناعية",
@@ -48,7 +51,8 @@
       "costLabel": "مجاني",
       "tracks": [
         "mechatronics"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "Embedded C: أساسيات الهاردوير وكتابة Device Drivers",
@@ -62,7 +66,8 @@
       "costLabel": "مجاني حاليًا (كان 250 جنيه)",
       "tracks": [
         "mechatronics"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "ميكاترونكس وتحكم آلي بشهادات سيمنس (SMSCP / SITRAIN)",
@@ -77,7 +82,8 @@
       "tracks": [
         "mechatronics",
         "automotive"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "التدريب الصيفي في المعهد القومي للاتصالات (مسار الإلكترونيات)",
@@ -91,7 +97,8 @@
       "costLabel": "مجاني (منحة تدريب)",
       "tracks": [
         "mechatronics"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "برنامج تطوير طلاب الجامعات والتدريب الصيفي في السويدي إلكتريك",
@@ -106,7 +113,8 @@
       "tracks": [
         "mechatronics",
         "energy"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "تدريب هندسة سيارات في ورش بورش وهارلي ديفيدسون وسكانيا",
@@ -120,7 +128,8 @@
       "costLabel": "مدفوع (تدريب بمرتب)",
       "tracks": [
         "automotive"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "دبلومة السيارات الشاملة — ميكانيكا وكهرباء وتشخيص أعطال",
@@ -134,7 +143,8 @@
       "costLabel": "مدفوع — السعر مش منشور على الموقع، بيتقال في مكالمة التسجيل، وفيه خصم 35% حجز مبكر لأول 100",
       "tracks": [
         "automotive"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "الشاملة في الطاقة الشمسية (أونلاين) + كورسات قصيرة",
@@ -148,7 +158,8 @@
       "costLabel": "3500 جنيه للشاملة (50 ساعة) — 2400 جنيه PVsyst — 1200 جنيه طلمبات مياه شمسية",
       "tracks": [
         "energy"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "البرامج التدريبية في هيئة الطاقة الجديدة والمتجددة (NREA)",
@@ -162,7 +173,8 @@
       "costLabel": "مدفوع — السعر مش منشور وبيتحدد بالاستفسار",
       "tracks": [
         "energy"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "التدريب الصيفي «مصادر الطاقات المتجددة» لطلاب الهندسة",
@@ -176,7 +188,8 @@
       "costLabel": "مجاني",
       "tracks": [
         "energy"
-      ]
+      ],
+      "added": "2027-01-01"
     }
   ],
   "events": [
@@ -194,7 +207,8 @@
         "it",
         "it-cyber",
         "it-software"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "AWS Agentic AI Day - Egypt",
@@ -209,7 +223,8 @@
       "tracks": [
         "it",
         "it-cloud"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "Cairo Dreamin' 2027",
@@ -226,7 +241,8 @@
         "it",
         "it-software",
         "it-erp"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "ICA Africa 2027",
@@ -244,7 +260,8 @@
         "energy",
         "it-cyber",
         "it-iot"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "MENA Cyber Security Conference 2027 - Egypt Edition",
@@ -259,7 +276,8 @@
       "tracks": [
         "it",
         "it-cyber"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "Apache Iceberg - Middle East & Africa Community Meetup",
@@ -274,7 +292,8 @@
       "tracks": [
         "it",
         "it-data"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "NUCPA 2027 - Nile University Coding Arena",
@@ -289,7 +308,8 @@
       "tracks": [
         "it",
         "it-software"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "Egypt Energy Show 2027 (EGYPES)",
@@ -303,7 +323,8 @@
       "costLabel": "زيارة — التسجيل عبر المنظم",
       "tracks": [
         "energy"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "EVCharge Live Egypt 2027 — معرض شحن السيارات الكهربائية",
@@ -318,7 +339,8 @@
       "tracks": [
         "automotive",
         "energy"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "Solar & Storage Live Egypt 2027 — معرض الطاقة الشمسية والتخزين",
@@ -332,7 +354,8 @@
       "costLabel": "مجاني",
       "tracks": [
         "energy"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "ROV Egypt 2027 — مسابقة روبوتات تحت الماء",
@@ -346,7 +369,8 @@
       "costLabel": "التسجيل بالفرق — اسأل المنظم عن رسوم الاشتراك",
       "tracks": [
         "mechatronics"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "AISPRINT Hackathon - GDG on Campus EUI",
@@ -361,7 +385,8 @@
       "tracks": [
         "it",
         "it-software"
-      ]
+      ],
+      "added": "2026-12-31"
     },
     {
       "title": "معرض تكنولوجيا الأتمتة 2027 (+ معرض X Factory)",
@@ -375,7 +400,8 @@
       "costLabel": "زيارة المعرض — التسجيل عبر المنظم",
       "tracks": [
         "mechatronics"
-      ]
+      ],
+      "added": "2027-01-01"
     },
     {
       "title": "Autotech Egypt 2027 — معرض سوق ما بعد البيع للسيارات",
@@ -389,7 +415,8 @@
       "costLabel": "زيارة — التسجيل عبر المنظم",
       "tracks": [
         "automotive"
-      ]
+      ],
+      "added": "2027-01-01"
     }
   ]
 }
