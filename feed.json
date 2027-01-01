@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:03:56+02:00",
+  "updated": "2027-01-01T18:35:14+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -1052,6 +1052,111 @@
       "costLabel": "مجاني",
       "checked": "2027-01-01",
       "id": "0ui328s"
+    },
+    {
+      "title": "مقدمة في الأمن السيبراني — Cisco Networking Academy",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — Cisco Networking Academy (متاح بالعربي)",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.netacad.com/courses/introduction-to-cybersecurity",
+      "note": "متحقق ١ يناير ٢٠٢٧: مجاني، ٦ ساعات، للمبتدئين، وبيخلص بشارات رقمية. متاح بالعربي.",
+      "summary": "أول كورس في الأمن السيبراني من سيسكو: أنواع الهجمات، حماية الأجهزة والشبكات، والوظائف اللي في المجال. ٦ ساعات بس، وبيخلص بشارات تتحط على لينكدإن — أحسن بداية قبل أي حاجة مدفوعة.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-cyber"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "591d26a",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Python Essentials 1 — سيسكو",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — Cisco Networking Academy",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.netacad.com/courses/python-essentials-1",
+      "note": "متحقق ١ يناير ٢٠٢٧: مجاني، ٣٠ ساعة، ومن غير أي خبرة سابقة. بيحضّرك لامتحان PCEP من Python Institute.",
+      "summary": "كورس بايثون من الصفر: المتغيرات، الشروط، اللوب، الدوال، والقوائم، بتمارين عملية. ٣٠ ساعة بشهادات لكل جزء — وده اللي بيتبني عليه أي مسار برمجة أو أمن سيبراني بعده.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-software"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "bu4i836",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Linux Unhatched — أساسيات لينكس في ٨ ساعات",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — Cisco Networking Academy",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.netacad.com/courses/linux-unhatched",
+      "note": "متحقق ١ يناير ٢٠٢٧: مجاني، ٨ ساعات، للمبتدئين، وفيه تمارين على جهاز لينكس افتراضي.",
+      "summary": "أساسيات لينكس اللي أي مسار شبكات أو أمن أو سيرفرات بيبدأ بيها: سطر الأوامر، الملفات، والصلاحيات. ٨ ساعات بس، وبيجهزك لـLinux Essentials بعدها.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-networks"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "bsftszu",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Azure Fundamentals — مسار مايكروسوفت المجاني",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — Microsoft Learn",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/",
+      "note": "متحقق ١ يناير ٢٠٢٧: التدريب مجاني بالكامل؛ امتحان شهادة AZ-900 هو اللي بيدفع فيه لو حبيت.",
+      "summary": "٣ وحدات من مايكروسوفت عن السحابة: الموديلات، الخدمات الأساسية، والأمان والتكاليف. بالإنجليزي وبتمارين جوه المنصة، وأرخص مدخل لمسار cloud.",
+      "costKind": "free",
+      "costLabel": "التدريب مجاني — الامتحان مدفوع",
+      "tracks": [
+        "it",
+        "it-cloud"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "gmu42ej",
+      "checked": "2027-01-01"
+    },
+    {
+      "title": "Learn Python — كاجل (٥ ساعات بشهادة)",
+      "kind": "كورس",
+      "level": "للطلبة",
+      "where": "أونلاين — Kaggle Learn",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.kaggle.com/learn/python",
+      "note": "متحقق ١ يناير ٢٠٢٧: مجاني، ٥ ساعات، وبيخلص بشهادة إتمام. التمارين كود جوه المتصفح.",
+      "summary": "كورس بايثون قصير بمشاكل عملية على بيانات حقيقية: المتغيرات، الدوال، القوائم، والقواميس. مناسب لو عايز تلمس الداتا والذكاء الاصطناعي من أول أسبوع.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-data"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true,
+      "id": "lx6ar5h",
+      "checked": "2027-01-01"
     }
   ],
   "events": [
@@ -1325,5 +1430,5 @@
       "checked": "2027-01-01"
     }
   ],
-  "checked_at": "2027-01-01T18:03:56+02:00"
+  "checked_at": "2027-01-01T18:35:14+02:00"
 }
