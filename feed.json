@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:20:00+02:00",
+  "updated": "2027-01-01T04:33:59+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -13,7 +13,8 @@
         "it-cyber"
       ],
       "added": "2026-12-31",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": true
     },
     {
       "title": "ITIDA Gigs - الدورة الثانية",
@@ -26,7 +27,8 @@
         "it"
       ],
       "added": "2026-12-31",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": true
     },
     {
       "title": "Cisco Networking Basics",
@@ -40,7 +42,8 @@
         "it-networks"
       ],
       "added": "2026-12-31",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": true
     },
     {
       "title": "خريطة طريق مهندس الأتمتة الصناعية",
@@ -56,7 +59,8 @@
         "mechatronics"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": true
     },
     {
       "title": "Embedded C: أساسيات الهاردوير وكتابة Device Drivers",
@@ -72,7 +76,8 @@
         "mechatronics"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": true
     },
     {
       "title": "ميكاترونكس وتحكم آلي بشهادات سيمنس (SMSCP / SITRAIN)",
@@ -89,7 +94,8 @@
         "automotive"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": false
     },
     {
       "title": "التدريب الصيفي في المعهد القومي للاتصالات (مسار الإلكترونيات)",
@@ -105,7 +111,8 @@
         "mechatronics"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": false
     },
     {
       "title": "برنامج تطوير طلاب الجامعات والتدريب الصيفي في السويدي إلكتريك",
@@ -122,7 +129,8 @@
         "energy"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": false
     },
     {
       "title": "تدريب هندسة سيارات في ورش بورش وهارلي ديفيدسون وسكانيا",
@@ -138,7 +146,8 @@
         "automotive"
       ],
       "added": "2027-01-01",
-      "deadline_iso": "2027-02-19"
+      "deadline_iso": "2027-02-19",
+      "remote": false
     },
     {
       "title": "دبلومة السيارات الشاملة — ميكانيكا وكهرباء وتشخيص أعطال",
@@ -154,7 +163,8 @@
         "automotive"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": false
     },
     {
       "title": "الشاملة في الطاقة الشمسية (أونلاين) + كورسات قصيرة",
@@ -170,7 +180,8 @@
         "energy"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": true
     },
     {
       "title": "البرامج التدريبية في هيئة الطاقة الجديدة والمتجددة (NREA)",
@@ -186,7 +197,8 @@
         "energy"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": false
     },
     {
       "title": "التدريب الصيفي «مصادر الطاقات المتجددة» لطلاب الهندسة",
@@ -202,7 +214,315 @@
         "energy"
       ],
       "added": "2027-01-01",
-      "deadline_iso": null
+      "deadline_iso": null,
+      "remote": false
+    },
+    {
+      "title": "AWS Educate — كورسات سحابة مجانية بشهادات",
+      "kind": "كورس",
+      "where": "أونلاين",
+      "deadline": "مفتوح — تتعلم في أي وقت",
+      "url": "https://aws.amazon.com/education/awseducate/",
+      "note": "مجاني بالكامل — التسجيل بإيميل ومن ١٣ سنة، من غير أي شرط دراسة. فيه معامل عملية على خدمات AWS وشهادات رقمية.",
+      "summary": "منصة أمازون التعليمية: مكتبة كورسات عن السحابة والذكاء الاصطناعي، بمعامل تدريب حقيقية على خدمات AWS، وBadges تتحط على لينكدإن. مش محتاج كلية ولا خبرة، وبتفيدك في أي مسار IT.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-cloud"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "Microsoft Learn Student Ambassadors",
+      "kind": "كورس",
+      "where": "أونلاين",
+      "deadline": "مفتوح — التقديم على مدار السنة",
+      "url": "https://mvp.microsoft.com/en-US/studentambassadors",
+      "note": "مجاني ومفتوح لأي طالب من أي خلفية — الموقع بيقول من غير امتحان قبول. بتتعلم Azure و AI وتعمل فعاليات في جامعتك.",
+      "summary": "برنامج طلابي من مايكروسوفت: كورسات مجانية على Microsoft Learn، ومسار قيادي بتعمل فيه ورش وفعاليات، وشهادة سفير بتتضاف للـCV. مناسب لطالب أول سنة عايز يبدأ يبني اسمه.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-cloud"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "Google Cloud Skills Boost — مسارات وشهادات مهارات",
+      "kind": "كورس",
+      "where": "أونلاين",
+      "deadline": "مفتوح — تتعلم في أي وقت",
+      "url": "https://www.cloudskillsboost.google/",
+      "note": "فيه محتوى مجاني، ومسار GEAR بيديك ٣٥ كريدت شهريًا ببلاش للتمارين العملية. الشهادات الرسمية المدفوعة اختيارية.",
+      "summary": "منصة جوجل للكورسات التقنية: مسارات Gemini والذكاء الاصطناعي والسحابة، بتمارين في بيئة حقيقية مش فيديوهات بس. المحتوى الأساسي مجاني، والاشتراك للشهادات بس.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-cloud",
+        "it-data"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "أساسيات شبكات الحاسب — مهارة-تك",
+      "kind": "كورس",
+      "where": "أونلاين — منصة مهارة-تك التابعة لمعهد تكنولوجيا المعلومات (ITI)",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://maharatech.gov.eg/course/view.php?id=22",
+      "note": "مجاني وشهادة إتمام من ITI — ١٧ فيديو في ساعة، وتقييمه ٤.٥ من ٢٤٦٧ طالب. أول خطوة قبل CCNA.",
+      "summary": "كورس بالعربي بيغطي أساسيات الشبكات: الموديلات، العناوين، البروتوكولات، وطبقات الشبكة. ساعة واحدة بس، وده أحسن حاجة تبدأ بيها لو ناوي مسار شبكات.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-networks"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "مقدمة إنترنت الأشياء — سلسلة مكونات القيمة",
+      "kind": "كورس",
+      "where": "أونلاين — منصة مهارة-تك (ITI)",
+      "deadline": "مفتوح — كان ٥٠٠ جنيه وبقى مجاني",
+      "url": "https://maharatech.gov.eg/course/view.php?id=15",
+      "note": "مجاني دلوقتي (كان بـ٥٠٠ جنيه) — ٤ فصول و٢١ فيديو في ساعتين وربع، وشهادة إتمام.",
+      "summary": "بيشرح سلسلة القيمة في إنترنت الأشياء من الحساس للكلاود: الأجهزة، الاتصال، المنصات، والتطبيقات. مناسب لطالب أول سنة عايز يفهم المجال من فوق قبل ما يغرق في تفاصيل.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-iot"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "تعلم البرمجة بلغة C من البداية للإحتراف",
+      "kind": "كورس",
+      "where": "أونلاين — منصة مهارة-تك (ITI)",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://maharatech.gov.eg/course/view.php?id=2247",
+      "note": "١١ فصل و١٢١ فيديو (٥ ساعات وربع) بالعربي ومجاني — ونفس اللغة اللي بتستخدمها في الأنظمة المدمجة.",
+      "summary": "كورس C كامل بالعربي من الأساسيات لحد المؤشرات والملفات. لو داخل ميكاترونكس أو إمبيدد، دي اللغة اللي هتحتاجها في أول ترم.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-software",
+        "mechatronics"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "Global UGRAD 2027–2028 — فصل دراسي مجاني في أمريكا",
+      "kind": "منحة",
+      "where": "الولايات المتحدة — فصل دراسي كامل",
+      "deadline": "١١ يناير ٢٠٢٧ — ١١:٥٩ مساءً بتوقيت الساحل الشرقي",
+      "url": "https://www.globalugrad.org/apply/",
+      "note": "منحة كاملة: دراسة فصل + سكن + تذاكر + مصاريف شهرية. لطلاب البكالوريوس، والتقديم أونلاين. مصر من الدول المشاركة — راجع شروط بلدك في صفحة التقديم.",
+      "summary": "برنامج تبادل من وزارة الخارجية الأمريكية: فصل دراسي في جامعة أمريكية بمصاريف كاملة، مع تدريب مهني وأنشطة تطوعية. المقابلات في السفارة الأمريكية بين يناير ومارس، والنتيجة في مارس–أبريل.",
+      "costKind": "free",
+      "costLabel": "منحة كاملة",
+      "tracks": [
+        "it",
+        "mechatronics",
+        "automotive",
+        "energy"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": "2027-01-11",
+      "remote": false
+    },
+    {
+      "title": "ESP32 للمبتدئين — سانعة أكاديمي",
+      "kind": "كورس",
+      "where": "القاهرة — حضوري (سانعة / فاب لاب مصر)",
+      "deadline": "دفعات متكررة — جولة جديدة كل فترة",
+      "url": "https://san3aacademy.com/programs/?audience=learners",
+      "note": "٨٠٠٠ جنيه وتقسيط متاح — ١٣ جلسة (~٤٤ ساعة)، مش محتاج أي خبرة. أرخص باب تدخل بيه الإلكترونيات بإيدك.",
+      "summary": "بوتكامب حضوري من الصفر: توصل دايرة، تقرا حساسات، وتطلع بمشروع شغال على ESP32. مناسب لأي حد عايز يمسك هاردوير فعليًا مش فيديوهات بس.",
+      "costKind": "paid",
+      "costLabel": "٨٠٠٠ جنيه — تقسيط متاح",
+      "tracks": [
+        "mechatronics",
+        "it-iot"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": false
+    },
+    {
+      "title": "Maker Diploma — من الفكرة لنموذج شغال في ٣ شهور",
+      "kind": "كورس",
+      "where": "القاهرة — هايبرد",
+      "deadline": "يبدأ ٢٨ يونيو ٢٠٢٧ — التسجيل المبكر مفتوح",
+      "url": "https://san3aacademy.com/programs/?audience=learners",
+      "note": "١٨٠٠٠ جنيه وتقسيط متاح — ٣ شهور و٢٠٠+ ساعة و٧ وحدات. من ٢٠ سنة وطالع، ومش محتاج شهادة هندسة.",
+      "summary": "دبلومة هايبرد من سانعة: من التصميم للتصنيع الرقمي للبرمجة، وتخرج بنموذج ذكي شغال ومعرض في الآخر. أطول وأعمق حاجة في القايمة دي.",
+      "costKind": "paid",
+      "costLabel": "١٨٠٠٠ جنيه — تقسيط متاح",
+      "tracks": [
+        "mechatronics"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": "2027-06-28",
+      "remote": false
+    },
+    {
+      "title": "IoT Explorers Bootcamp — ٤ جلسات وأول داشبورد",
+      "kind": "كورس",
+      "where": "القاهرة — حضوري أو أونلاين",
+      "deadline": "دفعات متكررة",
+      "url": "https://san3aacademy.com/programs/?audience=learners",
+      "note": "٤٠٠٠ جنيه حضوري / ٧٠٠٠ أونلاين — ٤ جلسات (١٦ ساعة). أرخص مدخل لإنترنت الأشياء.",
+      "summary": "بتوصل حساسات على ESP32، تبعت البيانات لكلاود، وتعمل داشبورد حي. مناسب لطالب أول سنة عايز مشروع يتحط في CV بسرعة.",
+      "costKind": "paid",
+      "costLabel": "٤٠٠٠ جنيه حضوري / ٧٠٠٠ أونلاين",
+      "tracks": [
+        "mechatronics",
+        "it-iot"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "تصميم الدوائر المتكاملة التناظرية (CMOS Analog IC Design)",
+      "kind": "كورس",
+      "where": "أونلاين — منصة مهارة-تك (ITI)",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://maharatech.gov.eg/course/view.php?id=14",
+      "note": "مجاني — ١٥ فصل و٩٨ فيديو (١٥ ساعة) وشهادة إتمام. ده المسار اللي بيوصل لشغل في شركات الشرائح.",
+      "summary": "كورس في تصميم الدوائر التناظرية: الترانزستورات، المحاكاة، والاختبار. تقيل على أول سنة، بس هو الباب الحقيقي لصناعة أشباه الموصلات.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "mechatronics"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "كورس تكنولوجيا السيارات الكهربائية — Rally Group Academy",
+      "kind": "كورس",
+      "where": "القاهرة — أكاديمية رالي موتورز (حضوري)",
+      "deadline": "يبدأ ٢٨ فبراير",
+      "url": "https://www.rallymotorsgroup.com/en/academy/electrical-vehicles-technology-course",
+      "note": "٥٠٠٠ جنيه — ٥ أيام، وفيها تجربة قيادة عربية كهربائية وزيارة ورشة. الدفعة الجديدة تبدأ ٢٨ فبراير.",
+      "summary": "كورس EVT2 من أكاديمية مجموعة رالي: مكونات السيارة الكهربائية الـ١٣، أنظمة السلامة، البلاتفورمز، والتحديات، مع تجربة قيادة حقيقية وزيارة ورشة. تدريب فني عملي مش نظري.",
+      "costKind": "paid",
+      "costLabel": "٥٠٠٠ جنيه",
+      "tracks": [
+        "automotive",
+        "energy"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": "2027-02-28",
+      "remote": false
+    },
+    {
+      "title": "بطاريات الجهد العالي للسيارات الكهربائية — مستوى متقدم",
+      "kind": "كورس",
+      "where": "القاهرة — أكاديمية رالي موتورز",
+      "deadline": "دفعات — راجع جدول الأكاديمية",
+      "url": "https://www.rallymotorsgroup.com/en/academy/advanced-electric-vehicles-course--high-voltage-batteries",
+      "note": "١٢٠٠٠ جنيه. مستوى متقدم بيأهل مهندسين يتعاملوا مع حزم الجهد العالي — خده بعد الكورس الأساسي.",
+      "summary": "متخصص في حزم البطاريات عالية الجهد: التركيب، السلامة، والتشخيص. ده التخصص اللي الشركات بتدفع فيه أكتر في سوق السيارات الكهربائية.",
+      "costKind": "paid",
+      "costLabel": "١٢٠٠٠ جنيه",
+      "tracks": [
+        "automotive",
+        "energy"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": false
+    },
+    {
+      "title": "Reception Engineer — مهندس استقبال ورشة السيارات",
+      "kind": "كورس",
+      "where": "القاهرة — أكاديمية رالي موتورز",
+      "deadline": "يبدأ ١٥ مارس",
+      "url": "https://www.rallymotorsgroup.com/en/academy",
+      "note": "٤٠٠٠ جنيه — أول درجة في سلم ورش السيارات، وبتشتغل بيها فعلًا بعد الكورس.",
+      "summary": "بيأهلك تستقبل العربية، تشخص المشكلة، وتكتب أمر الشغل — الوظيفة اللي كل ورشة محتاجاها. أرخص وأسرع مدخل لسوق السيارات.",
+      "costKind": "paid",
+      "costLabel": "٤٠٠٠ جنيه",
+      "tracks": [
+        "automotive"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": "2027-03-15",
+      "remote": false
+    },
+    {
+      "title": "E-Mobility Smart Solutions — جلسة من Vector",
+      "kind": "كورس",
+      "where": "أونلاين — مهارة-تك (ITI) بالتعاون مع Vector",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://maharatech.gov.eg/course/view.php?id=2264",
+      "note": "مجاني — جلسة واحدة عن مكونات الشحن وسوفتوير محطة الشحن والتوافق. قصيرة، بس من شركة بتصنع الأدوات دي فعلًا.",
+      "summary": "جلسة تقنية من Vector، الشركة الألمانية اللي بتصنع أدوات تطوير إلكترونيات السيارات، عن منظومة شحن السيارات الكهربائية. مناسبة تعرف بيها المجال بيشتغل إزاي من جوه.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "automotive",
+        "energy",
+        "it"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "Schneider Electric Global Student Experience",
+      "kind": "كورس",
+      "where": "أونلاين",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://careers.se.com/early-careers",
+      "note": "مجاني وأونلاين — مسارات في الطاقة المستدامة والمهارات الرقمية وسلسلة الإمداد. شنايدر بتوظف من البرنامج ده.",
+      "summary": "برنامج طلابي مجاني من شنايدر إلكتريك: كورسات أونلاين في الطاقة والاستدامة والمهارات الرقمية، وبيعرفك على مسارات الشغل في الشركة. مفتوح لأي طالب.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "energy",
+        "it"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
+    },
+    {
+      "title": "Solar Energy Engineering — TU Delft على edX",
+      "kind": "كورس",
+      "where": "أونلاين",
+      "deadline": "مفتوح — تتعلم في أي وقت",
+      "url": "https://www.edx.org/learn/solar-energy",
+      "note": "المحتوى بيتشاف مجاني في وضع Audit، والشهادة بتتكلف. ٨ كورسات في ٩ شهور — خدها على مراحل.",
+      "summary": "أشهر مسار أكاديمي في هندسة الطاقة الشمسية: الخلايا، الأنظمة، التصميم، والاقتصاد. تقيل، بس مرجعه قوي لأي حد جدي في المجال.",
+      "costKind": "free",
+      "costLabel": "مجاني في وضع Audit — الشهادة مدفوعة",
+      "tracks": [
+        "energy"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": null,
+      "remote": true
     }
   ],
   "events": [
@@ -222,7 +542,8 @@
         "it-software"
       ],
       "added": "2026-12-31",
-      "deadline_iso": "2027-01-16"
+      "deadline_iso": "2027-01-16",
+      "remote": true
     },
     {
       "title": "AWS Agentic AI Day - Egypt",
@@ -239,7 +560,8 @@
         "it-cloud"
       ],
       "added": "2026-12-31",
-      "deadline_iso": "2027-01-18"
+      "deadline_iso": "2027-01-18",
+      "remote": false
     },
     {
       "title": "Cairo Dreamin' 2027",
@@ -258,7 +580,8 @@
         "it-erp"
       ],
       "added": "2026-12-31",
-      "deadline_iso": "2027-01-30"
+      "deadline_iso": "2027-01-30",
+      "remote": false
     },
     {
       "title": "ICA Africa 2027",
@@ -278,7 +601,8 @@
         "it-iot"
       ],
       "added": "2026-12-31",
-      "deadline_iso": "2027-02-01"
+      "deadline_iso": "2027-02-01",
+      "remote": false
     },
     {
       "title": "MENA Cyber Security Conference 2027 - Egypt Edition",
@@ -295,7 +619,8 @@
         "it-cyber"
       ],
       "added": "2026-12-31",
-      "deadline_iso": "2027-02-02"
+      "deadline_iso": "2027-02-02",
+      "remote": false
     },
     {
       "title": "Apache Iceberg - Middle East & Africa Community Meetup",
@@ -312,7 +637,8 @@
         "it-data"
       ],
       "added": "2026-12-31",
-      "deadline_iso": "2027-02-04"
+      "deadline_iso": "2027-02-04",
+      "remote": false
     },
     {
       "title": "NUCPA 2027 - Nile University Coding Arena",
@@ -329,7 +655,8 @@
         "it-software"
       ],
       "added": "2026-12-31",
-      "deadline_iso": "2027-02-06"
+      "deadline_iso": "2027-02-06",
+      "remote": false
     },
     {
       "title": "Egypt Energy Show 2027 (EGYPES)",
@@ -345,7 +672,8 @@
         "energy"
       ],
       "added": "2027-01-01",
-      "deadline_iso": "2027-03-30"
+      "deadline_iso": "2027-03-30",
+      "remote": false
     },
     {
       "title": "EVCharge Live Egypt 2027 — معرض شحن السيارات الكهربائية",
@@ -362,7 +690,8 @@
         "energy"
       ],
       "added": "2027-01-01",
-      "deadline_iso": "2027-04-18"
+      "deadline_iso": "2027-04-18",
+      "remote": false
     },
     {
       "title": "Solar & Storage Live Egypt 2027 — معرض الطاقة الشمسية والتخزين",
@@ -378,7 +707,8 @@
         "energy"
       ],
       "added": "2027-01-01",
-      "deadline_iso": "2027-04-18"
+      "deadline_iso": "2027-04-18",
+      "remote": false
     },
     {
       "title": "ROV Egypt 2027 — مسابقة روبوتات تحت الماء",
@@ -394,7 +724,8 @@
         "mechatronics"
       ],
       "added": "2027-01-01",
-      "deadline_iso": "2027-04-21"
+      "deadline_iso": "2027-04-21",
+      "remote": false
     },
     {
       "title": "AISPRINT Hackathon - GDG on Campus EUI",
@@ -411,7 +742,8 @@
         "it-software"
       ],
       "added": "2026-12-31",
-      "deadline_iso": "2027-05-07"
+      "deadline_iso": "2027-05-07",
+      "remote": false
     },
     {
       "title": "معرض تكنولوجيا الأتمتة 2027 (+ معرض X Factory)",
@@ -427,7 +759,8 @@
         "mechatronics"
       ],
       "added": "2027-01-01",
-      "deadline_iso": "2027-06-01"
+      "deadline_iso": "2027-06-01",
+      "remote": false
     },
     {
       "title": "Autotech Egypt 2027 — معرض سوق ما بعد البيع للسيارات",
@@ -443,7 +776,28 @@
         "automotive"
       ],
       "added": "2027-01-01",
-      "deadline_iso": "2027-10-08"
+      "deadline_iso": "2027-10-08",
+      "remote": false
+    },
+    {
+      "title": "Automorrow 2027 — معرض مصر الدولي للسيارات",
+      "city": "مركز القاهرة الدولي للمؤتمرات — القاهرة",
+      "date": "2027-04-01",
+      "url": "https://automorrowegypt.com/",
+      "applyUrl": "https://automorrowegypt.com/ar/visit-ar/",
+      "speaker": "الوكلاء والشركات المصنعة",
+      "summary": "الدورة التانية من معرض مصر الدولي للسيارات: ٥ قاعات و٢٠ ألف متر و١٥٠+ عربية، من ١ لـ٤ أبريل. فرصة تشوف تقنيات النقل وتتكلم مع الوكلاء والشركات.",
+      "note": "التذاكر لسه ما فتحتش — سجّل بياناتك على صفحة الزيارة وهما يبلغوك. الأيام ١–٤ أبريل.",
+      "costKind": "unknown",
+      "costLabel": "التذاكر تُعلن قريبًا",
+      "tracks": [
+        "automotive",
+        "energy",
+        "mechatronics"
+      ],
+      "added": "2027-01-01",
+      "deadline_iso": "2027-04-01",
+      "remote": false
     }
   ]
 }
