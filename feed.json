@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T05:16:05+02:00",
+  "updated": "2027-01-01T05:22:20+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -17,7 +17,8 @@
       "remote": true,
       "summary": "برنامج منحة من وزارة الاتصالات: ١٤ أسبوع تدريب مجاني في مسارات SOC Analyst و Penetration Tester ومسارات تقنية تانية، أونلاين أو في مراكز إبداع بالمحافظات، للطلاب والخريجين. الدورة السادسة بتبدأ ٢٩ يناير، والقبول بأولوية التسجيل مش بامتحان.",
       "costKind": "free",
-      "costLabel": "مجاني"
+      "costLabel": "مجاني",
+      "checked": "2026-12-31"
     },
     {
       "title": "ITIDA Gigs - الدورة الثانية",
@@ -34,7 +35,8 @@
       "remote": true,
       "summary": "برنامج من ITIDA و Sprints لمدة ٣ شهور عن العمل الحر: تتعلم تبني بروفايل وتجيب أول مشروع مدفوع بالدولار، بمهام حقيقية ومتابعة. للطلاب من ١٨ سنة، ويحتاج إنجليزي B1 واختبار تقني للقبول.",
       "costKind": "free",
-      "costLabel": "مجاني"
+      "costLabel": "مجاني",
+      "checked": "2026-12-31"
     },
     {
       "title": "Cisco Networking Basics",
@@ -52,7 +54,8 @@
       "remote": true,
       "summary": "كورس شبكات مجاني من Cisco Networking Academy بيغطي أساسيات الشبكات والبروتوكولات والأمان، متاح بالعربي، وشهادته بتفيد في أي مسار شبكات أو أمن سيبراني.",
       "costKind": "free",
-      "costLabel": "مجاني"
+      "costLabel": "مجاني",
+      "checked": "2026-12-31"
     },
     {
       "title": "خريطة طريق مهندس الأتمتة الصناعية",
@@ -69,7 +72,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "Embedded C: أساسيات الهاردوير وكتابة Device Drivers",
@@ -86,7 +90,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "ميكاترونكس وتحكم آلي بشهادات سيمنس (SMSCP / SITRAIN)",
@@ -104,7 +109,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "التدريب الصيفي في المعهد القومي للاتصالات (مسار الإلكترونيات)",
@@ -121,7 +127,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "برنامج تطوير طلاب الجامعات والتدريب الصيفي في السويدي إلكتريك",
@@ -139,7 +146,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "تدريب هندسة سيارات في ورش بورش وهارلي ديفيدسون وسكانيا",
@@ -156,7 +164,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-02-19",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "دبلومة السيارات الشاملة — ميكانيكا وكهرباء وتشخيص أعطال",
@@ -173,7 +182,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "الدبلومة الشاملة في الطاقة الشمسية (أونلاين)",
@@ -190,7 +200,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "البرامج التدريبية في هيئة الطاقة الجديدة والمتجددة (NREA)",
@@ -207,7 +218,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "التدريب الصيفي «مصادر الطاقات المتجددة» لطلاب الهندسة",
@@ -224,7 +236,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "AWS Educate — كورسات سحابة مجانية بشهادات",
@@ -242,7 +255,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "Microsoft Learn Student Ambassadors",
@@ -260,7 +274,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "Google Skills — مسارات وشهادات مهارات",
@@ -279,7 +294,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "أساسيات شبكات الحاسب — مهارة-تك",
@@ -297,7 +313,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "مقدمة إنترنت الأشياء — سلسلة مكونات القيمة",
@@ -315,7 +332,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "تعلم البرمجة بلغة C من البداية للاحتراف",
@@ -334,7 +352,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "Global UGRAD 2027–2028 — فصل دراسي مجاني في أمريكا",
@@ -354,7 +373,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-01-11",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "ESP32 للمبتدئين — سانعة أكاديمي",
@@ -372,7 +392,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "Maker Diploma — من الفكرة لنموذج شغال في ٣ شهور",
@@ -389,7 +410,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-06-28",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "IoT Explorers Bootcamp — ٤ جلسات وأول داشبورد",
@@ -407,7 +429,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "تصميم الدوائر المتكاملة التناظرية (CMOS Analog IC Design)",
@@ -424,7 +447,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "كورس تكنولوجيا السيارات الكهربائية — Rally Group Academy",
@@ -442,7 +466,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-02-28",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "بطاريات الجهد العالي للسيارات الكهربائية — مستوى متقدم",
@@ -460,7 +485,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "كورس مهندس استقبال ورش السيارات — Rally Group Academy",
@@ -477,7 +503,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "E-Mobility Smart Solutions — جلسة من Vector",
@@ -496,7 +523,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "Schneider Electric Global Student Experience",
@@ -514,7 +542,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "كورسات هندسة الطاقة الشمسية على edX",
@@ -531,7 +560,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "منحة الحكومة التركية للبكالوريوس (Türkiye Bursları) 2027",
@@ -551,7 +581,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-02-20",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "منحة المجر الحكومية Stipendium Hungaricum 2027/2028",
@@ -571,7 +602,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-02-01",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "منح الحكومة الصينية للبكالوريوس 2027/2028 (عن طريق البعثات)",
@@ -591,7 +623,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-01-10",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "منح جامعة خليفة (أبوظبي) للبكالوريوس — قبول خريف ٢٠٢٧",
@@ -610,7 +643,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-02-01",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "تدريب ريا الشتوي Explore Winter Internship 2027",
@@ -627,7 +661,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "برنامج Next Gen Catalyst في بيتي مصر — ٦ شهور",
@@ -644,7 +679,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "تدريب أونلاين في تطوير البرمجيات والـAI — Lamdax",
@@ -662,7 +698,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "تدريب مهندس بيانات (Databricks) — IBM مصر",
@@ -681,7 +718,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "وسم بيانات LiDAR أونلاين — T63",
@@ -700,7 +738,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "مُقيّم جودة عربي — TELUS Digital (دوام جزئي)",
@@ -719,7 +758,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "ممثل خدمة عملاء إنجليزي — Concentrix (من البيت)",
@@ -737,7 +777,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "دعم عملاء فينتك إنجليزي — Concentrix (من البيت)",
@@ -755,7 +796,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": true
+      "remote": true,
+      "checked": "2027-01-01"
     },
     {
       "title": "برنامج Graduate In Training — سوفت وير مدمج في فاليو",
@@ -776,7 +818,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "برنامج Future Energy للخريجين (فني) — سيمنس إنرجي مصر",
@@ -795,7 +838,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "مهندس أنظمة مبتدئ (Junior Application Engineer) — شنايدر إلكتريك",
@@ -815,7 +859,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "تدريب أنظمة القوى — دوام جزئي في سيمنس للصناعة، القاهرة",
@@ -834,7 +879,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "مهندس تطبيقات سوفت وير أول — Turbomachinery Controls في شنايدر",
@@ -853,7 +899,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "مهندس SRE أول — Valeo GISACC",
@@ -872,7 +919,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     }
   ],
   "events": [
@@ -893,7 +941,8 @@
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-01-16",
-      "remote": true
+      "remote": true,
+      "checked": "2026-12-31"
     },
     {
       "title": "AWS Agentic AI Day - Egypt",
@@ -911,7 +960,8 @@
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-01-18",
-      "remote": false
+      "remote": false,
+      "checked": "2026-12-31"
     },
     {
       "title": "Cairo Dreamin' 2027",
@@ -931,7 +981,8 @@
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-01-30",
-      "remote": false
+      "remote": false,
+      "checked": "2026-12-31"
     },
     {
       "title": "ICA Africa 2027",
@@ -952,7 +1003,8 @@
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-02-01",
-      "remote": false
+      "remote": false,
+      "checked": "2026-12-31"
     },
     {
       "title": "MENA Cyber Security Conference 2027 - Egypt Edition",
@@ -970,7 +1022,8 @@
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-02-02",
-      "remote": false
+      "remote": false,
+      "checked": "2026-12-31"
     },
     {
       "title": "NUCPA 2027 - Nile University Coding Arena",
@@ -988,7 +1041,8 @@
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-02-06",
-      "remote": false
+      "remote": false,
+      "checked": "2026-12-31"
     },
     {
       "title": "Egypt Energy Show 2027 (EGYPES)",
@@ -1005,7 +1059,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-03-30",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "EVCharge Live Egypt 2027 — معرض شحن السيارات الكهربائية",
@@ -1023,7 +1078,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-04-18",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "Solar & Storage Live Egypt 2027 — معرض الطاقة الشمسية والتخزين",
@@ -1040,7 +1096,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-04-18",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "ROV Egypt 2027 — مسابقة روبوتات تحت الماء",
@@ -1057,7 +1114,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-04-21",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "AISPRINT Hackathon - GDG on Campus EUI",
@@ -1075,7 +1133,8 @@
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-05-07",
-      "remote": false
+      "remote": false,
+      "checked": "2026-12-31"
     },
     {
       "title": "معرض تكنولوجيا الأتمتة 2027 (+ معرض X Factory)",
@@ -1092,7 +1151,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-06-01",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "Autotech Egypt 2027 — معرض سوق ما بعد البيع للسيارات",
@@ -1109,7 +1169,8 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-10-08",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     },
     {
       "title": "Automorrow 2027 — معرض مصر الدولي للسيارات",
@@ -1129,7 +1190,9 @@
       ],
       "added": "2027-01-01",
       "deadline_iso": "2027-04-01",
-      "remote": false
+      "remote": false,
+      "checked": "2027-01-01"
     }
-  ]
+  ],
+  "checked_at": "2027-01-01"
 }
