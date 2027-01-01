@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T03:10:00+02:00",
+  "updated": "2027-01-01T03:16:00+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -9,7 +9,8 @@
       "url": "https://depi.gov.eg/",
       "note": "أربعة عشر أسبوعًا مجانًا من وزارة الاتصالات، بمسارات SOC Analyst و Penetration Tester، للطلاب والخريجين، والتدريب يبدأ ٢٩ يناير. شرط التسجيل: إنهاء كورس Oracle MyLearn مجاني.",
       "tracks": [
-        "it"
+        "it",
+        "it-cyber"
       ]
     },
     {
@@ -31,7 +32,8 @@
       "url": "https://www.netacad.com/courses/networking-basics",
       "note": "كورس شبكات مجاني من Cisco Networking Academy، متاح بالعربي، وشهادته تفيد في أي مسار شبكات.",
       "tracks": [
-        "it"
+        "it",
+        "it-networks"
       ]
     }
   ],
@@ -47,7 +49,9 @@
       "costKind": "free",
       "costLabel": "مجاني",
       "tracks": [
-        "it"
+        "it",
+        "it-cyber",
+        "it-software"
       ]
     },
     {
@@ -61,7 +65,8 @@
       "costKind": "unknown",
       "costLabel": "مش معلن",
       "tracks": [
-        "it"
+        "it",
+        "it-cloud"
       ]
     },
     {
@@ -76,7 +81,9 @@
       "costKind": "free",
       "costLabel": "مجاني للطلبة",
       "tracks": [
-        "it"
+        "it",
+        "it-software",
+        "it-erp"
       ]
     },
     {
@@ -92,7 +99,9 @@
       "tracks": [
         "it",
         "mechatronics",
-        "energy"
+        "energy",
+        "it-cyber",
+        "it-iot"
       ]
     },
     {
@@ -106,7 +115,8 @@
       "costKind": "free",
       "costLabel": "مجاني بتسجيل",
       "tracks": [
-        "it"
+        "it",
+        "it-cyber"
       ]
     },
     {
@@ -120,7 +130,8 @@
       "costKind": "free",
       "costLabel": "مجاني بتسجيل",
       "tracks": [
-        "it"
+        "it",
+        "it-data"
       ]
     },
     {
@@ -134,7 +145,8 @@
       "costKind": "free",
       "costLabel": "مجاني للتصفية الأونلاين",
       "tracks": [
-        "it"
+        "it",
+        "it-software"
       ]
     },
     {
@@ -148,7 +160,8 @@
       "costKind": "free",
       "costLabel": "مجاني",
       "tracks": [
-        "it"
+        "it",
+        "it-software"
       ]
     }
   ]
