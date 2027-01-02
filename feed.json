@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T16:32:17+02:00",
+  "updated": "2027-01-02T16:40:13+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -1857,6 +1857,111 @@
       "costLabel": "مجاني",
       "checked": "2027-01-02",
       "id": "0fajvy1"
+    },
+    {
+      "title": "PortSwigger Web Security Academy — تدريب أمن ويب مجاني",
+      "kind": "كورس",
+      "where": "أونلاين — PortSwigger (صنّاع Burp Suite)",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://portswigger.net/web-security",
+      "note": "ده اللي بيفرّق في السي في: ابدأ بمسارات Learning paths وبعدين حل الـ labs بالمستوى Practitioner.",
+      "tracks": [
+        "it",
+        "it-cyber",
+        "it-software"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "أقوى تدريب أمن ويب مجاني على الإنترنت، من الشركة اللي عاملة Burp Suite: معامل تفاعلية (labs) بتخترق فيها ثغرات حقيقية في بيئة آمنة، من أساسيات SQL injection و XSS لحد ثغرات متقدمة. مجاني بالكامل وself-paced، وبيتابع تقدمك.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "1bg4f9c"
+    },
+    {
+      "title": "IBM SkillsBuild — تعلّم AI وأمن سيبراني وبيانات مجانًا",
+      "kind": "كورس",
+      "where": "أونلاين — IBM SkillsBuild",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://skillsbuild.org/",
+      "note": "مجاني بالكامل ومفتوح لأي حد — ابدأ بمسار AI Fundamentals أو Cybersecurity Fundamentals.",
+      "tracks": [
+        "it",
+        "it-data",
+        "it-cyber",
+        "it-cloud"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "منصة IBM المجانية بالكامل: مسارات في الذكاء الاصطناعي والأمن السيبراني وتحليل البيانات وإدارة المشروعات، بشهادات رقمية من IBM (Credentials). مناسبة كبداية منظمة من غير ما تدفع، وفيها مسارات للمبتدئين.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "0q4pu10"
+    },
+    {
+      "title": "Bask Health — تدريب هندسة تعلّم آلي (عن بعد من مصر)",
+      "kind": "تدريب",
+      "where": "أونلاين — Remote Egypt",
+      "deadline": "مفتوح — التقديم على الإعلان",
+      "url": "https://jobs.workable.com/view/i3BQNTnEsMBRJ9fX8LwHAw/remote-machine-learning-engineering-intern-in-egypt-at-bask-health",
+      "note": "الإعلان منزّل من شهر ولسه معروض، دوام كامل ومدفوع. محتاج بايثون وأساسيات ML.",
+      "tracks": [
+        "it",
+        "it-data"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "نفس الشركة الأمريكية اللي نزّلت تدريب هندسة السوفتوير، عندها تدريب تعلّم آلي عن بعد من مصر: شغل على موديلات وبيانات في منصة تكنولوجيا صحة بتخدم عيادات وشركات رعاية صحية.",
+      "costKind": "unknown",
+      "costLabel": "تدريب مدفوع",
+      "checked": "2027-01-02",
+      "id": "1tb19v3",
+      "level": "للطلبة"
+    },
+    {
+      "title": "Azkatech — ERP Implementer/Consultant (Odoo)",
+      "kind": "وظيفة",
+      "where": "القاهرة — هايبرد (عن بعد جزئي)",
+      "deadline": "الإعلان بيقفل ١٠ يناير ٢٠٢٧",
+      "url": "https://odoojobs.com/en/jobs/azkatech-erp-implementer-consultant-odoo-egypt-remote",
+      "note": "الإعلان بيقفل ١٠ يناير ٢٠٢٧ — قدّم قبل كده. شغل هايبرد من القاهرة، ومطلوب إنجليزي.",
+      "tracks": [
+        "it",
+        "it-erp"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-01-10",
+      "remote": false,
+      "summary": "وظيفة junior (٠–٢ سنة خبرة) في تطبيق أنظمة ERP على Odoo: تجميع متطلبات العميل، تحليل وتصميم الحل، وتوثيق الشغل. مدخل حقيقي لمجال ERP من غير ما تحتاج شهادة Odoo.",
+      "costKind": "unknown",
+      "costLabel": "وظيفة",
+      "checked": "2027-01-02",
+      "id": "0s9yql7",
+      "level": "حديث تخرج"
+    },
+    {
+      "title": "Introduction to the Internet of Things — edX (Arduino وESP)",
+      "kind": "كورس",
+      "where": "أونلاين — UPValenciaX على edX",
+      "deadline": "الدورة شغالة لحد ٢٢ نوفمبر ٢٠٢٧",
+      "url": "https://www.edx.org/learn/iot-internet-of-things/universitat-politecnica-de-valencia-introduction-to-the-internet-of-things",
+      "note": "مجاني في وضع Audit — لو عايز الشهادة الموثقة بفلوس. مناسب لو معاك Arduino أو ESP32.",
+      "tracks": [
+        "it",
+        "it-iot"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-11-22",
+      "remote": true,
+      "summary": "كورس تمهيدي في إنترنت الأشياء: أساسيات الإلكترونيات والبرمجة على Arduino و ESP، بمشاريع عملية صغيرة. متاح مجانًا في وضع Audit، والدورة شغالة من ٢٥ ديسمبر لحد ٢٢ نوفمبر ٢٠٢٧.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "0zblmcu"
     }
   ],
   "events": [
