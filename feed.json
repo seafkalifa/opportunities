@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T18:40:31+02:00",
+  "updated": "2027-01-02T06:08:58+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -1596,6 +1596,149 @@
       "deadline_iso": "2027-04-01",
       "remote": false,
       "checked": "2027-01-01"
+    },
+    {
+      "title": "OWASP Cairo - AI Meets Quantum",
+      "city": "أونلاين",
+      "date": "2027-01-02",
+      "url": "https://www.meetup.com/owasp-cairo-chapter/events/317712745/",
+      "speaker": "أحمد عبدالله — بالتعاون مع ITI",
+      "summary": "جلسة أونلاين من فرع OWASP القاهرة بالتعاون مع معهد تكنولوجيا المعلومات، عن إزاي الذكاء الاصطناعي والحوسبة الكمية بيغيّروا شكل الأمن السيبراني والثقة الرقمية. الجلسة فيها محورين: العلم اللي ورا تهديدات الكم، والطريق لأمن مقاوم للكم (quantum-safe). مجاني وRSVP على Meetup وخلاص.",
+      "note": "السبت ٢ يناير الساعة ١٠ صباحًا — النهاردة.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-cyber",
+        "it-software",
+        "it-networks"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-01-02",
+      "remote": true,
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Alexandria DevFest 2026 — GDG Alexandria",
+      "city": "الإسكندرية — قصر ثقافة الأنفوشي",
+      "date": "2027-01-23",
+      "url": "https://gdg.community.dev/events/details/google-gdg-alexandria-presents-alexandria-devfest-2026/",
+      "speaker": "متحدثين من GDG Alexandria وWTM Alexandria",
+      "summary": "أكبر تجمّع مطورين في إسكندرية، يوم كامل عن الـ AI والكلاود وتطوير السوفتوير، بتنظيم GDG Alexandria وWTM. محاضرات وناس من السوق وشبكة تعارف، والدخول مجاني بـ RSVP على صفحة الإيفنت.",
+      "note": "السبت ٢٣ يناير من ٩ الصبح لـ ٦ المغرب في قصر ثقافة الأنفوشي، الجمرك. الدخول مجاني، والسفر لإسكندرية على حسابك.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-software",
+        "it-cloud",
+        "it-data",
+        "it-networks"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-01-23",
+      "remote": false,
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "The Agentic Shift — هاكاثون FCAI E-Club",
+      "city": "الجيزة — كريتيفا الدقي",
+      "date": "2027-01-27",
+      "url": "https://fcai-eclub.vercel.app/events/mindshift/hackathon",
+      "speaker": "FCAI E-Club — جوه Mindshift v2.0",
+      "summary": "هاكاثون عن الـ AI agents: فرق من ٣ لـ ٤ أفراد تبني حل كامل لمسألة حقيقية، والشرط إن الـ agent ينفّذ مهام مش بس يرد. التسجيل مجاني، والتأهيل على مراحل بمتابعة تقنية وبزنس، و٤٠+ فريق بيوصلوا للنهائي و٣ فرق بتفوز. مفتوح لطلبة الجامعات والخريجين والمهتمين بالـ AI.",
+      "note": "يومين ٢٧ و٢٨ يناير في كريتيفا الجيزة. التسجيل على الموقع بعد ما تعمل حساب، والفرق بتتراجع مش أسبقية.",
+      "applyUrl": "https://fcai-eclub.vercel.app/events/mindshift/register",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-software",
+        "it-data",
+        "it-cyber"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-01-27",
+      "remote": false,
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Global Game Jam 2027 — EDIN Campus",
+      "city": "العاصمة الإدارية — EDIN Campus",
+      "date": "2027-01-28",
+      "url": "https://globalgamejam.org/jam-sites/2027/ggj27-edin-campus-egypt-game-developers-egd",
+      "speaker": "EDIN Campus وEgypt Game Developers (EGD)",
+      "summary": "٤٨ ساعة تبني فيها لعبة من فكرة واحدة، ضمن أكبر جيم جام في العالم. مفتوح للطلبة والمحترفين واللي أول مرة، وتقدر تيجي لوحدك وتلاقي فريق في اليوم. المكان EDIN Campus (جامعة كندا في مصر سابقًا) في العاصمة الإدارية، والدخول مجاني بس السن ١٨+.",
+      "note": "من ٢٧ لـ ٣٠ يناير. سجّل على موقع الجيم جام واختار موقع EDIN.",
+      "costKind": "free",
+      "costLabel": "مجاني — ١٨+",
+      "tracks": [
+        "it",
+        "it-software"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-01-28",
+      "remote": false,
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Founders Live Cairo — بيتش نايت للمؤسسين",
+      "city": "الجيزة — كريتيفا الدقي",
+      "date": "2027-01-30",
+      "url": "https://luma.com/founderslive-cairo-2027-01",
+      "speaker": "مصطفى شحات (MENA Director) وضحى سعيد",
+      "summary": "أمسية بيتشنج: ٥ مؤسسين، كل واحد ٩٩ ثانية، وأربع دقايق أسئلة من الجمهور، والتصويت بيحدد الفايز. مناسبة لو عايز تشوف إزاي فكرة بتتقدّم لمستثمر، وتتعرف على ناس من إيكوسيستم الشركات الناشئة في مصر. التسجيل مجاني على Luma.",
+      "note": "السبت ٣٠ يناير من ١٠ الصبح لـ ٢ الظهر. كريتيفا منشأة حكومية، فمحتاج كمان فورم تسجيل بالاسم والرقم القومي قبل الدخول.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-01-30",
+      "remote": false,
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "Egypt Azure Community — Hybrid Cloud with Azure Arc",
+      "city": "أونلاين",
+      "date": "2027-02-20",
+      "url": "https://www.meetup.com/egyptazurecommunity/events/312364383/",
+      "speaker": "عماد عادل — Egypt Azure Community",
+      "summary": "ورشة أونلاين بالعربي من مجتمع Azure المصري عن الكلاود الهجين: إزاي تدير سيرفرات ومحطات عندك وعلى Azure بنفس الأدوات باستخدام Azure Arc وAzure Local. أول مدخل كويس للكلاود والـ DevOps، ومجانية.",
+      "note": "السبت ٢٠ فبراير الساعة ٧ مساءً، أونلاين.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "tracks": [
+        "it",
+        "it-cloud",
+        "it-networks"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-02-20",
+      "remote": true,
+      "checked": "2027-01-02"
+    },
+    {
+      "title": "KCD Cairo 2027 — Kubernetes Community Days",
+      "city": "القاهرة",
+      "date": "2027-04-16",
+      "url": "https://kcdcairo.com/",
+      "speaker": "منظمين محليين مدعومين من CNCF",
+      "summary": "يوم Kubernetes والـ cloud native في القاهرة، مدعوم من CNCF وبنفس سلوك KubeCon. جلسات وورش وناس شغالة على Kubernetes في الإنتاج من مصر والمنطقة. التسجيل لسه ما اتفتحش، لكن باب المتحدثين مفتوح لحد ١ فبراير.",
+      "note": "الجمعة ١٦ أبريل. لو حابب تتكلم، الـCFP بيقفل ١ فبراير؛ والتسجيل هيتعلن على نفس الصفحة.",
+      "costKind": "unknown",
+      "costLabel": "التسجيل لسه هيتفتح",
+      "tracks": [
+        "it",
+        "it-cloud",
+        "it-networks",
+        "it-software"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-04-16",
+      "remote": false,
+      "checked": "2027-01-02"
     }
   ],
   "checked_at": "2027-01-01T18:40:31+02:00"
