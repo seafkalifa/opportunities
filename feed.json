@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T06:08:58+02:00",
+  "updated": "2027-01-02T11:33:42+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -1325,6 +1325,193 @@
       "added": "2027-01-01",
       "checked": "2027-01-01",
       "id": "t6c47nx"
+    },
+    {
+      "title": "SAP Learning — كورسات SAP مجانية للطلبة",
+      "kind": "كورس",
+      "where": "أونلاين — منصة SAP الرسمية",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://learning.sap.com/",
+      "note": "مفتوح طول السنة، وتبدأ من مسار Students ومش محتاج شركة ولا حساب مدفوع. أول خطوة كويسة لو عايز تشتغل في شركات بتشتغل بـ SAP.",
+      "tracks": [
+        "it",
+        "it-erp"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "منصة SAP الرسمية للتعلم، وفيها محتوى مجاني مخصص للطلبة في أنظمة ERP بتاعة SAP: S/4HANA والمالية وسلاسل الإمداد والمشتريات. المحتوى والتدريب المجاني مفتوح لأي حد، والشهادة الرسمية بفلوس.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "0t9mnbd"
+    },
+    {
+      "title": "Oracle MyLearn — تدريب وشهادات مجانية من Oracle وOpenAI",
+      "kind": "كورس",
+      "where": "أونلاين — Oracle MyLearn",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://mylearn.oracle.com/ou/story/163512",
+      "note": "دي نفس المنصة اللي برنامج DEPI بيطلب منك تخلص كورس منها قبل التسجيل، فابدأ بيها من دلوقتي وتبقى جاهز.",
+      "tracks": [
+        "it",
+        "it-erp",
+        "it-cloud",
+        "it-data"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "تدريب مجاني من Oracle University في OCI والـ AI وقواعد البيانات وOracle Fusion Applications (أنظمة ERP وCRM)، ومعاه مسارات شهادة مجانية. وفي كورسات AI جوه نفس المنصة معمولة بالتعاون مع OpenAI.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "19p33ul"
+    },
+    {
+      "title": "Salesforce Trailhead — تعلّم CRM مجانًا بإيدك",
+      "kind": "كورس",
+      "where": "أونلاين — Trailhead",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://trailhead.salesforce.com/",
+      "note": "مرتبطة بإيفنت Cairo Dreamin' يوم ٣٠ يناير — لو خلصت مسار Admin قبلها هتفهم الجلسات وتقدر تتكلم مع الناس.",
+      "tracks": [
+        "it",
+        "it-erp",
+        "it-software"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "منصة تدريب مجانية من Salesforce، بتتعلم فيها CRM وأتمتة الشغل وبناء الـ AI agents على بيئة حقيقية، بمسارات مرتبة وشارات بدل الامتحانات. مفتوحة لأي حد ومجانية بالكامل.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "1lxgsxi"
+    },
+    {
+      "title": "Microsoft Dynamics 365 — مسارات ERP وCRM مجانية",
+      "kind": "كورس",
+      "where": "أونلاين — Microsoft Learn",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://learn.microsoft.com/en-us/training/dynamics365/",
+      "note": "المسارات مجانية بالكامل، وامتحان الشهادة اختياري وبفلوس. ابدأ بمسار Fundamentals.",
+      "tracks": [
+        "it",
+        "it-erp"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "مسارات تعلم مجانية من Microsoft Learn في Dynamics 365: الـ CRM والـ ERP والمالية والعمليات، بشرح ودروس تفاعلية. كويس كأول تعريف بأنظمة ERP اللي الشركات الكبيرة بتشتغل بيها.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "1663dea"
+    },
+    {
+      "title": "CyberTalents — تحديات CTF مجانية وفرص شغل أمن سيبراني",
+      "kind": "كورس",
+      "where": "أونلاين — منصة مصرية (سمارت فيلدج)",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://cybertalents.com/challenges",
+      "note": "ابدأ بتحديات Easy وكمّل بروفايلك — الشركات بتشوف ترتيبك على المنصة.",
+      "tracks": [
+        "it",
+        "it-cyber",
+        "it-networks"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "منصة مصرية فيها تحديات أمن سيبراني مجانية بمستويات من المبتدئ للمتقدم، ومسابقات CTF بترتيب عالمي، وقسم وظايف للشركات بيدور على ناس من المنصة. أحسن حاجة تبدأ بيها بعد الكورسات لأنك بتطبّق بإيدك على تحديات حقيقية.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "0ciw2vo"
+    },
+    {
+      "title": "Fortinet — كورسات أمن شبكات مجانية بشهادة NSE",
+      "kind": "كورس",
+      "where": "أونلاين — Fortinet Training Institute",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.fortinet.com/training-certification",
+      "note": "الكورسات الأساسية مجانية بالكامل على Training Institute؛ ابدأ بمسار Fundamentals.",
+      "tracks": [
+        "it",
+        "it-cyber",
+        "it-networks"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "برنامج شهادات Fortinet NSE، وفيه كورسات self-paced مجانية من أساسيات الأمن السيبراني لحد المستويات المتقدمة، بمعامل تدريب عملية على الـ firewall. أمن الشبكات والـ firewall من أكتر الحاجات المطلوبة في السوق المصري.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "1pa1yhn"
+    },
+    {
+      "title": "CCNA: Introduction to Networks — أول كورس في مسار CCNA",
+      "kind": "كورس",
+      "where": "أونلاين — Cisco Networking Academy",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.netacad.com/courses/ccna-introduction-networks",
+      "note": "سجّل على NetAcad واختار النسخة العربية لو الإنجليزي تقيل عليك. الكورس ده بيبني اللي بعده في نفس السلسلة.",
+      "tracks": [
+        "it",
+        "it-networks",
+        "it-cyber"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "أول كورس في سلسلة CCNA من Cisco Networking Academy: أساسيات الشبكات والـ IP والـ switching والـ routing، ومتاح بالعربي. التسجيل والتعلّم الذاتي مجاني على NetAcad، وده الطريق الرسمي لشهادة CCNA اللي أي شركة شبكات بتطلبها.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "1hsjvvm"
+    },
+    {
+      "title": "Juniper Open Learning — كورسات شبكات مجانية",
+      "kind": "كورس",
+      "where": "أونلاين — Juniper Learning Portal",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://learningportal.juniper.net/juniper/user_activity_info.aspx?id=12715",
+      "note": "الكورس اللي في اللينك متقدم شوية — لو أول مرة، ابدأ بـ JNCIA-Junos من نفس البوابة.",
+      "tracks": [
+        "it",
+        "it-networks"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "برنامج Juniper Open Learning بيدي كورسات self-paced مجانية (السعر ٠ دولار) في الراوتينج والسويتشنج وJunos، من مستوى المبتدئ لحد JNCIS. مفيد إنك تشوف vendor تاني غير Cisco، والمحتوى بيتقفل بسرعة فلو عايزه سجّل بدري.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "17slfpc"
+    },
+    {
+      "title": "Introduction to IoT and Digital Transformation — سيسكو",
+      "kind": "كورس",
+      "where": "أونلاين — Cisco Networking Academy",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.netacad.com/courses/introduction-iot?courseLang=en-US",
+      "note": "مجاني بالكامل وself-paced — حوالي ٦ ساعات، وبياخد شهادة إتمام من سيسكو.",
+      "tracks": [
+        "it",
+        "it-iot",
+        "it-networks"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "كورس مجاني من Cisco Networking Academy بيشرح إنترنت الأشياء من الصفر: إزاي الأجهزة بتتوصل بالشبكة، وإزاي البيانات بتتحوّل لقرار، والتحول الرقمي في الصناعة والصحة والمدن. متاح بالعربي وأكتر من مليون واحد مسجل فيه.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "1hgr0vg"
     }
   ],
   "events": [
@@ -1381,7 +1568,8 @@
       "tracks": [
         "it",
         "it-software",
-        "it-erp"
+        "it-erp",
+        "it-networks"
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-01-30",
@@ -1403,7 +1591,8 @@
         "mechatronics",
         "energy",
         "it-cyber",
-        "it-iot"
+        "it-iot",
+        "it-networks"
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-02-01",
@@ -1422,7 +1611,8 @@
       "costLabel": "مجاني بتسجيل",
       "tracks": [
         "it",
-        "it-cyber"
+        "it-cyber",
+        "it-networks"
       ],
       "added": "2026-12-31",
       "deadline_iso": "2027-02-02",
