@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T16:28:03+02:00",
+  "updated": "2027-01-02T16:32:17+02:00",
   "items": [
     {
       "title": "رواد مصر الرقمية DEPI - الدورة السادسة",
@@ -772,7 +772,9 @@
       "costLabel": "٢٥–٣٠ جنيه/ساعة (لحد ٥٠ بالخبرة)",
       "tracks": [
         "it",
-        "it-data"
+        "it-data",
+        "automotive",
+        "mechatronics"
       ],
       "added": "2027-01-01",
       "deadline_iso": null,
@@ -1746,6 +1748,115 @@
       "costLabel": "مجاني",
       "checked": "2027-01-02",
       "id": "0e6zg5n"
+    },
+    {
+      "title": "University of the People — بكالوريوس أونلاين بدون مصاريف دراسية",
+      "kind": "منحة",
+      "where": "أونلاين — جامعة أمريكية معتمدة",
+      "deadline": "التقديم لحد ٧ يناير ٢٠٢٧",
+      "url": "https://www.uopeople.edu/",
+      "note": "آخر ميعاد للتقديم ٧ يناير ٢٠٢٧ — لو مهتم لازم تحرّك الأسبوع ده. محتاج شهادة الثانوية وإنجليزي.",
+      "tracks": [
+        "it",
+        "mechatronics",
+        "automotive",
+        "energy"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-01-07",
+      "remote": true,
+      "summary": "جامعة أمريكية معتمدة، ١٠٠٪ أونلاين، ومن غير مصاريف دراسية (بتدفع رسوم امتحانات صغيرة لكل مادة بس). فيها بكالوريوس علوم حاسب وإدارة أعمال، ومعترف بيها في أكتر من ٢٧٠ ألف طالب حول العالم. باب التقديم للفصل الجاي مفتوح لحد ٧ يناير.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "0yrw1j8"
+    },
+    {
+      "title": "Aspire Leaders Program 2027 — برنامج قيادة مجاني أونلاين من هارفارد",
+      "kind": "منحة",
+      "where": "أونلاين — Aspire Institute (هارفارد)",
+      "deadline": "التقديم لحد ١٠ يناير ٢٠٢٧",
+      "url": "https://www.aspireleaders.org/program/aspire-leaders-program/",
+      "note": "التقديم بيقفل ١٠ يناير ٢٠٢٧ — مجاني ومش محتاج أي رسوم، وبيتقبل طلبة سنة أولى.",
+      "tracks": [
+        "it",
+        "mechatronics",
+        "automotive",
+        "energy"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": "2027-01-10",
+      "remote": true,
+      "summary": "برنامج ٦ أسابيع أونلاين ومجاني بالكامل، متأسس جوه هارفارد، لطلبة الجامعة اللي أول واحد في عيلته يدخل جامعة أو دخله محدود. بيديك أدوات القيادة والتواصل والـ networking وشهادة، ومجتمع عالمي من طلبة زيك.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "19ekbex"
+    },
+    {
+      "title": "أكاديمية مهارات المستقبل 2027 — كورسات كورسيرا وIBM مجانًا",
+      "kind": "منحة",
+      "where": "أونلاين — Knowledge4All / UNDP",
+      "deadline": "التقديم مفتوح",
+      "url": "https://egyincs.com/opportunities/undp-mbrf-future-skills-academy/",
+      "note": "التقديم أونلاين ومفتوح، والتخصص مش محدد — تقدر تختار المسار اللي يناسبك.",
+      "tracks": [
+        "it",
+        "mechatronics",
+        "automotive",
+        "energy"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "مبادرة من مشروع المعرفة Knowledge4All (برنامج الأمم المتحدة الإنمائي ومؤسسة محمد بن راشد) بتدي تراخيص مجانية لكورسات كورسيرا وIBM في مجالات زي البيانات والـ AI وإدارة المشروعات، لطلبة وخريجين من كل محافظات مصر.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "03rjtx9"
+    },
+    {
+      "title": "Bask Health — تدريب هندسة سوفتوير (عن بعد من مصر)",
+      "kind": "تدريب",
+      "where": "أونلاين — Remote Egypt",
+      "deadline": "مفتوح — التقديم على الإعلان",
+      "url": "https://jobs.workable.com/view/pm8LS2QXfkELSbV3NYfuz6/remote-software-engineering-intern-in-egypt-at-bask-health",
+      "note": "الإعلان منزّل من شهر ولسه معروض. محتاج أساسيات برمجة قوية — ده تدريب مدفوع مش تطوعي.",
+      "tracks": [
+        "it",
+        "it-software"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "شركة أمريكية في تكنولوجيا الصحة بتوظّف متدرب هندسة سوفتوير عن بعد من مصر، دوام كامل، والشغل جنب فريق المنتج على مهام حقيقية في منصة بتستخدمها عيادات وشركات رعاية صحية.",
+      "costKind": "unknown",
+      "costLabel": "تدريب مدفوع",
+      "checked": "2027-01-02",
+      "id": "0uwrw4d",
+      "level": "للطلبة"
+    },
+    {
+      "title": "Internet Society — كورسات أونلاين مجانية في الإنترنت والأمن",
+      "kind": "كورس",
+      "where": "أونلاين — Internet Society",
+      "deadline": "مفتوح — بيتعلم في أي وقت",
+      "url": "https://www.internetsociety.org/learning/",
+      "note": "مجاني بالكامل وself-paced — سجّل وحدة وحدة، مش لازم تخلصهم ورا بعض.",
+      "tracks": [
+        "it",
+        "it-networks",
+        "it-cyber",
+        "it-cloud"
+      ],
+      "added": "2027-01-02",
+      "deadline_iso": null,
+      "remote": true,
+      "summary": "منظمة الإنترنت العالمية (ISOC) بتدي كورسات أونلاين مجانية بالعربي والإنجليزي في حوكمة الإنترنت وأمن الشبكات وأساسيات البنية التحتية، بشهادات إتمام. مصدر قوي لأي حد داخل شبكات أو أمن سيبراني.",
+      "costKind": "free",
+      "costLabel": "مجاني",
+      "checked": "2027-01-02",
+      "id": "0fajvy1"
     }
   ],
   "events": [
